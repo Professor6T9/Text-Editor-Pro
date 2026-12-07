@@ -2,7 +2,7 @@
 
 **A practical Windows text editor for large files and everyday text-processing work.**
 
-![Text Editor Pro icon](branding/Professor.png)
+![Text Editor Pro icon]([branding/Professor.png](https://i.ibb.co.com/4Z2yK5jJ/e1657e58-db67-4e92-8866-a752ca11da1f.png))
 
 Text Editor Pro brings common editing and bulk text tools into one Windows application. Open several documents in tabs, search with regular expressions, bookmark matching lines, clean up lists, sort or remove duplicate entries, and split or merge text files without switching between separate utilities.
 
