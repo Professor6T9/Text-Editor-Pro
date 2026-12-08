@@ -1,48 +1,88 @@
-# Text Editor Pro By Professor6T9
+# Text Editor Pro for Windows — Large File Editor & Text Processing Tool
 
-**A practical Windows text editor for large files and everyday text-processing work.**
+<p align="center">
+  <a href="https://t.me/Professor6T9">
+    <img src="https://i.ibb.co.com/4Z2yK5jJ/e1657e58-db67-4e92-8866-a752ca11da1f.png"
+         alt="Text Editor Pro By Professor6T9 — Windows large-file text editor and text-processing tools"
+         width="100%">
+  </a>
+</p>
 
-<a href="https://ibb.co.com/gMd1mBD6"><img src="https://i.ibb.co.com/4Z2yK5jJ/e1657e58-db67-4e92-8866-a752ca11da1f.png" alt="e1657e58-db67-4e92-8866-a752ca11da1f" border="0" /></a>
+<p align="center">
+  <strong>Text Editor Pro By Professor6T9</strong><br>
+  A Windows text editor for large files, search and replace, regular expressions, bookmarks, sorting, duplicate removal, and bulk text processing.
+</p>
 
-Text Editor Pro brings common editing and bulk text tools into one Windows application. Open several documents in tabs, search with regular expressions, bookmark matching lines, clean up lists, sort or remove duplicate entries, and split or merge text files without switching between separate utilities.
+<p align="center">
+  <strong>Version:</strong> 2.3 Performance Preview &nbsp; | &nbsp;
+  <strong>Platform:</strong> Windows 10 / 11 (64-bit)
+</p>
+
+Text Editor Pro is a Windows desktop text editor built for people who work with large text files, long lists, URLs, logs, and other text-based data. It combines everyday editing with practical tools for finding, replacing, sorting, cleaning, splitting, and merging text.
+
+If you are looking for a **large file text editor**, a **Windows text editor with regex search**, a **bulk text processing tool**, or another option to evaluate alongside **Notepad++** and **EmEditor**, Text Editor Pro is worth trying. Its focus is on bringing common text-processing tasks into one desktop workspace.
 
 **Developer:** Professor6T9  
-**Contact:** [Telegram – @Professor6T9](https://t.me/Professor6T9)  
-**Current package:** v2.2  
-**Platform:** Windows 10/11, 64-bit
+**Telegram:** [@Professor6T9](https://t.me/Professor6T9)  
+**Current release:** v2.3 Performance Preview  
+**Platform:** Windows 10 / 11, 64-bit
+
+---
+
+## Why try Text Editor Pro?
+
+Text Editor Pro is intended for workflows where a basic notepad is not enough, but you still want a straightforward Windows application.
+
+- Open and navigate large text files using page-based reading.
+- Search and replace text, including regular-expression patterns.
+- Highlight search matches and bookmark matching lines.
+- Sort lines, remove duplicates, and clean up lists.
+- Split a file by size, line count, or a chosen number of parts.
+- Merge multiple text files into one output.
+- Work with multiple documents in tabs.
+- Use the application offline for normal local editing and processing.
+
+### Comparing text editor options?
+
+People searching for a **Notepad++ alternative**, an **EmEditor alternative**, or a **large text file editor for Windows** usually have different needs. Text Editor Pro is another option to evaluate if your work involves large text files and built-in bulk-processing tools.
+
+It is not a drop-in replacement for every feature in Notepad++ or EmEditor, and it is not affiliated with either project. Compare the workflows you rely on and test it with copies of your own files before making it part of your regular setup.
 
 ---
 
 ## Features
 
-### Large-file reading and navigation
+### Large file reading and navigation
 
-- Page-based reading instead of loading the entire file into the editor at once.
-- Streaming file scans and a sparse line index for navigation through large files.
+- Page-based reading instead of loading the entire file into the editor control at once.
+- Streaming scans and a sparse line index for navigating large files.
 - Go to line, move between pages, and jump to the beginning or end of a file.
-- A full-file scrollbar for moving through long documents.
-- Background processing with progress updates and a cancel option for supported tasks.
+- Full-file scrollbar for navigating long documents.
+- Background processing, progress updates, and cancellation for supported operations.
 
-The project includes an optional 30 GB scan-and-navigation test. That test is not part of the normal test run and does **not** mean every editing or processing operation has been verified on a 30 GB file. Actual performance depends on the computer, storage space, file structure and operation being performed.
+The source package includes an optional 30 GB scan-and-navigation test. This test checks file creation, line scanning, indexing, and navigation near the end of a 30,000,000,000-byte file. It does **not** verify that every editing or processing operation works on every 30 GB file.
 
-### Find, replace and regular expressions
+### Find, replace, and regular expressions
 
 - Find next and find previous.
 - Replace one match or replace all matches.
 - Literal-text and regular-expression search modes.
-- Match-case, whole-word and wrap-around options in the Find / Replace dialog.
-- Highlight matching text, count matching lines and bookmark matching lines.
-- Built-in patterns for email addresses, URLs, empty lines and digits.
+- Match-case, whole-word, and wrap-around options in the Find / Replace dialog.
+- Highlight matching text and count matching lines.
+- Bookmark lines that match the current search pattern.
+- Built-in patterns for common text formats such as email addresses, URLs, digits, and empty lines.
 
-### Bookmarks
+The regular-expression engine uses Go's RE2 syntax. Some features available in other regex engines may not be supported.
 
-- Bookmark the current line, selected lines or all matching lines.
+### Bookmark manager
+
+- Bookmark the current line, selected lines, or matching lines.
 - Move to the next or previous bookmark.
-- Copy, cut, export or delete bookmarked lines.
+- Copy, cut, export, or delete bookmarked lines.
 - Clear all bookmarks or invert the bookmark selection.
 - View bookmark counts and page information.
 
-**Clipboard note:** Copying bookmarked text has a 64 MiB safety limit. Use **Export Bookmarked Lines** for larger selections.
+**Clipboard limit:** Copying bookmarked text is limited to 64 MiB for safety. Use **Export Bookmarked Lines** for larger selections.
 
 ### Sorting and duplicate removal
 
@@ -51,61 +91,99 @@ The project includes an optional 30 GB scan-and-navigation test. That test is no
 - Sort by line length.
 - Remove duplicate lines while keeping the first occurrence.
 - Remove duplicates with case-insensitive matching.
-- Remove duplicates after trimming whitespace and ignoring case.
+- Remove duplicates after trimming leading and trailing whitespace.
 
-### File and text tools
+### File and text processing tools
 
 - Remove empty or whitespace-only lines.
 - Extract lines that match the current search pattern.
 - Remove lines that match the current search pattern.
 - Count lines in a file.
-- Split a file by line count or by size in MiB.
+- Split a file by line count.
+- Split a file by size in MiB.
 - Split a file into a chosen number of approximately equal, line-balanced parts.
 - Merge multiple input files into one output file.
 - Open the folder containing the latest output.
 
-### Encoding
+### Encoding support
 
-- Detect UTF-8 and UTF-16 little-endian / big-endian text, using a BOM where available and a heuristic for some BOM-less UTF-16 files.
-- Handle invalid UTF-8 bytes with a Windows-1252 fallback.
+- Detect UTF-8 and UTF-16 little-endian / big-endian text using a BOM where available.
+- Use a heuristic to identify some BOM-less UTF-16 files.
+- Handle invalid UTF-8 bytes using a Windows-1252 fallback.
 - Convert supported input to UTF-8 or UTF-16 LE / BE.
 
-Encoding detection is not universal. If a file uses a different legacy code page, verify the converted output before replacing or deleting the original.
+Encoding detection is not universal. If a file uses another legacy code page, check the converted output before replacing or deleting the original.
 
-### Workspace and appearance
+### Multi-tab workspace and appearance
 
 - Open multiple files in one window, with up to 16 document tabs.
 - Drag and drop files into the application.
-- Dark and light themes.
+- Switch between Dark and Light themes.
 - Show or hide the Quick Tools sidebar.
-- Zoom the editor text in or out.
-- Line, bookmark and processing information in the status area.
-- Draft recovery for supported unsaved editing sessions.
+- Zoom editor text in or out.
+- View line, bookmark, and processing information in the status area.
+- Recover supported unsaved editing drafts.
 
 ---
 
-## Download and installation
+## Performance update — v2.3
 
-The release package contains two Windows executables:
+Version 2.3 focuses on reducing avoidable work during large-file processing, with a target configuration of Windows x64, 8 GB RAM, and SSD storage.
 
-| File | Use |
+- Increased main sequential read/write buffers from 128 KiB to 1 MiB.
+- Increased external-sort chunks from 32 MiB to 48 MiB.
+- Limited the sort pipeline to a maximum of two concurrent workers (or fewer when `GOMAXPROCS` is lower).
+- Precomputed Unicode rune counts for line-length sorting instead of rebuilding rune slices during comparisons.
+- Improved case-insensitive duplicate comparison to avoid allocating a lowercase copy for every comparison.
+- Added an allocation-free ASCII case-insensitive search path for suitable queries.
+- Reduced avoidable byte/string conversions in the UTF-8 line reader.
+
+These are implementation optimizations, not a promise of a fixed speed increase on every computer. Real performance depends on CPU, available memory, SSD throughput, line length, file encoding, and the operation being performed.
+
+### v2.3 benchmark notes
+
+The included microbenchmarks were run in a Linux AMD64 build container using Go 1.23.2 and an AMD EPYC 9V74 CPU. They are not measurements from a typical Windows desktop or a direct end-to-end comparison of the complete application.
+
+| Benchmark | Result in the build environment |
+|---|---:|
+| 16 MiB sequential scan | 518.90 MB/s |
+| ASCII case-insensitive search fast path | 45,176 ns/op; 0 B/op; 0 allocs/op |
+| Lowercase-copy search baseline | 204,994 ns/op; 131,072 B/op; 1 alloc/op |
+
+The ASCII search microbenchmark was about 4.5× faster than its lowercase-copy baseline in that environment. Results will vary on other systems.
+
+See [`PERFORMANCE-PROFILE-v2.3.txt`](PERFORMANCE-PROFILE-v2.3.txt) and [`BENCHMARK-RESULTS-v2.3.txt`](BENCHMARK-RESULTS-v2.3.txt) for details.
+
+---
+
+## Download
+
+The v2.3 release package includes two Windows executables:
+
+| File | Description |
 |---|---|
-| `ProfessorTextEditor_Setup.exe` | Install the application and create shortcuts. |
-| `ProfessorTextEditor.exe` | Run the portable version without installing. |
+| `ProfessorTextEditor_Setup.exe` | Per-user Windows installer |
+| `ProfessorTextEditor.exe` | Portable application; no installation required |
 
-### Install
+Download the ZIP package from the project's **GitHub Releases** section, then extract it before running either executable.
 
-1. Download the release ZIP and extract it.
+### Install with the setup file
+
+1. Download and extract the release ZIP.
 2. Close any older running copy of Text Editor Pro.
 3. Run `ProfessorTextEditor_Setup.exe`.
 4. Follow the installer prompts.
 5. Start the application from the Desktop or Start Menu shortcut.
 
-### Portable use
+The installer is designed for a per-user installation and does not require administrator rights. Windows may show an unknown-publisher warning because the executable is not code-signed. Only run a copy obtained from a release source you trust.
 
-Extract the package and run `ProfessorTextEditor.exe` directly.
+### Run the portable version
 
-No Go installation is needed to run either prebuilt executable. Normal local editing and file-processing tasks do not require an online account.
+1. Extract the release ZIP.
+2. Run `ProfessorTextEditor.exe` from the extracted folder.
+3. Close any older running instance before starting another copy.
+
+No Go installation is required to run the prebuilt Windows executables.
 
 ---
 
@@ -118,107 +196,5 @@ No Go installation is needed to run either prebuilt executable. Normal local edi
 | `Ctrl + S` | Save |
 | `Ctrl + Shift + S` | Save As |
 | `Ctrl + W` | Close tab |
-| `Ctrl + Z` | Undo |
-| `Ctrl + Y` | Redo document operation |
 | `Ctrl + F` | Open Find / Replace dialog |
 | `Ctrl + H` | Open Find / Replace dialog with the Replace field focused |
-| `F3` | Find next |
-| `Shift + F3` | Find previous |
-| `Ctrl + G` | Focus the Go to line field |
-| `Ctrl + Shift + F2` | Bookmark selected lines, or the current line if nothing is selected |
-
-Some commands are also available from the menu and Quick Tools sidebar.
-
----
-
-## Build from source
-
-The application uses Go and the native Windows API. The included source build script targets Windows x64.
-
-### Requirements
-
-- Windows 10 or Windows 11, 64-bit.
-- Go 1.22 or newer.
-- Free disk space for build output and temporary files.
-
-### Build
-
-1. Install Go 1.22 or newer.
-2. Extract the repository.
-3. Open the `source` folder.
-4. Run `Build-Windows.bat`.
-
-The script runs the short Go test suite and builds `ProfessorTextEditor.exe` in the package's parent folder.
-
-You can also run the tests from the `source` folder:
-
-```powershell
-go test -short ./...
-```
-
-### Optional 30 GB scan test
-
-The repository includes an opt-in test named `TestReal30GB`. It creates a 30,000,000,000-byte temporary text file, scans and indexes its lines, then checks navigation near the end of the file. It is skipped during normal tests.
-
-Run it only when you have enough free disk space and time:
-
-```powershell
-$env:PROFESSOR_30GB_TEST = "1"
-go test -run TestReal30GB -v
-```
-
-This test checks large-file scanning and indexed navigation. It does not benchmark every feature—such as sorting, duplicate removal, regex replacement or editing—at 30 GB.
-
----
-
-## Important limits and notes
-
-- The line-based engine has an 8 MiB maximum line length. Operations stop safely when a line exceeds this limit.
-- Copying bookmarked text to the Windows clipboard is limited to 64 MiB. Export is available for larger selections.
-- Some operations need temporary disk space. Keep enough free space on the drive used for the working files and outputs.
-- Large-file performance varies with storage speed, available memory, line lengths and the operation selected.
-- Encoding detection may not identify every legacy encoding correctly. Check converted files before relying on them.
-- Keep a backup of important files, especially before bulk sorting, filtering, replacement or encoding conversion.
-- The 30 GB test is opt-in; a successful scan test should not be interpreted as a guarantee that every operation will handle every 30 GB file.
-
----
-
-## Project layout
-
-```text
-.
-├── branding/                         Application icon and branding resources
-├── installer/                        Windows installer source and bundled executables
-├── source/                            Go application source, build script and tests
-├── ProfessorTextEditor.exe            Portable Windows application
-├── ProfessorTextEditor_Setup.exe      Windows installer
-├── README-BANGLA-v2.2.txt             Bengali installation notes
-├── INSTALLATION-GUIDE-BANGLA-v2.2.txt Bengali installation guide
-├── RELEASE-NOTES-v2.2.txt             Version notes
-└── README.md                          Project overview
-```
-
----
-
-## Support and feedback
-
-If you find a bug or have a feature request, include:
-
-- Your Windows version.
-- The application version.
-- The steps that reproduce the issue.
-- The exact error message or a screenshot (remove private file contents first).
-
-**Developer:** Professor6T9  
-**Telegram:** [https://t.me/Professor6T9](https://t.me/Professor6T9)
-
----
-
-## License
-
-No open-source license is included in the v2.2 package. Until a license is added, do not assume that the source code may be copied, modified, redistributed or used commercially without the developer's permission.
-
----
-
-**Text Editor Pro By Professor6T9**  
-*Built for people who work with text.*
